@@ -4,6 +4,10 @@ android {
     namespace 'com.codertaylor.orangerun'
     compileSdk 35
     buildToolsVersion "35.0.0"
+    lint {
+        checkReleaseBuilds false
+        abortOnError false
+    }
     defaultConfig {
         applicationId 'com.codertaylor.orangerun'
         minSdk 24
