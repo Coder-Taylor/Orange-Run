@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">橙子快跑</string>
+    <string name="track_jump">双击让橙子跳高，长按蓄力后松手</string>
+    <string name="track_hint">双击跳跃 · 长按蓄力</string>
+</resources>
